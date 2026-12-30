@@ -1,0 +1,6 @@
+{
+  "name": "MB's Cafe",
+  "description": "MB's Cafe in Chakan, Maharashtra — a warm contemporary neighbourhood café for delicious food, great company, and memorable moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

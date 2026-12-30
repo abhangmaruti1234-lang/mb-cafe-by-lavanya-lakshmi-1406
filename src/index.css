@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-walnut-brown: #704B32;
+  --color-warm-cream: #F6F0E6;
+  --color-cafe-orange: #E65B32;
+  --color-teal-blue: #27899A;
+  --color-espresso: #30241E;
+  --color-golden-amber: #D5A34C;
+  --color-orange-tint: #FFEDE8;
+  --color-teal-tint: #D4F7FF;
+  --color-amber-tint: #FFEED9;
+
+  --color-light-surface: #F6F0E6;
+  --color-light-on-surface: #30241E;
+  --color-light-surface-container-low: #EFE7DA;
+  --color-light-surface-container: #E8E2D8;
+  --color-light-surface-container-high: #DED6C9;
+  --color-light-surface-card: #FFFBFF;
+  --color-light-on-surface-variant: #59413B;
+  --color-light-primary: #704B32;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-secondary: #006877;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-accent: #AD330A;
+  --color-light-on-accent: #FFFFFF;
+  --color-light-outline: #8D7169;
+  --color-light-outline-variant: #CBC6BC;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-success: #1B6E4B;
+  --color-light-on-success: #FFFFFF;
+
+  --font-display: "Poppins", sans-serif;
+  --font-headline: "Poppins", sans-serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+  --font-marathi: "Noto Sans Devanagari", "DM Sans", sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-section-lg: 64px;
+  --spacing-page-margin: 24px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-image-zoom: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: clamp(2.35rem, 4.2vw, 3.5rem);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 1.75rem;
+    line-height: 2.25rem;
+    letter-spacing: -0.01em;
+    font-weight: 600;
+  }
+  .text-headline-sm {
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 0.9375rem;
+    line-height: 1.25rem;
+    letter-spacing: 0.015em;
+    font-weight: 500;
+  }
+  .text-label-md {
+    font-size: 0.8125rem;
+    line-height: 1.125rem;
+    letter-spacing: 0.015em;
+    font-weight: 500;
+  }
+  .text-label-sm {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.03em;
+    font-weight: 500;
+  }
+  .text-marathi-md {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

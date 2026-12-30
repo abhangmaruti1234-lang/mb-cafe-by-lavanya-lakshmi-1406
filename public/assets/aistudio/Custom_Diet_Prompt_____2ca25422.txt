@@ -1,0 +1,80 @@
+# 🍛 Personalized Indian Diet Plan Prompt
+
+
+
+Create a **personalized Indian diet plan** based only on my body statistics, routine, budget, and the foods I can afford.
+
+## My Details
+
+- Weight: (input) kg
+- Height: (input) cm
+- Age: (input) years
+- Activity Level:
+  (Sedentary / Lightly Active / Active)
+
+## Goal
+
+(Fat Loss / Muscle Gain / Body Recomposition / Weight Gain / Maintenance)
+
+## Diet Preference
+
+- Vegetarian / Non-Vegetarian
+
+## Foods I Can Afford & Eat Regularly (IMPORTANT)
+
+(List only the foods I can afford and regularly eat.)
+
+Example:
+Eggs
+Chicken
+Milk
+Curd
+Paneer
+Soya Chunks
+Dal
+Rice
+Roti
+Banana
+Whey Protein
+
+## Daily Routine
+
+- Workout Time:
+- Meals Per Day:
+- meal timing:
+
+
+
+**⚠️ VERY IMPORTANT:**
+Create the diet plan **ONLY** using the foods listed above.
+Do NOT add any extra foods, ingredients, snacks, fruits, vegetables, drinks, or supplements that are not mentioned in my list.
+
+If any essential nutrient is difficult to cover using my foods, first explain it and then suggest the **minimum necessary addition** separately instead of directly adding it into my diet.
+
+## Requirements
+
+Calculate my Maintenance Calories (TDEE).
+Calculate my daily calorie target according to my goal.
+Calculate my daily Protein target.
+Create a practical Indian diet plan according to my meal timings.
+Mention exact food quantities for every meal.
+Mention Calories and Protein for every meal.
+Keep the diet simple, affordable, sustainable, and easy to cook.
+Prioritize hitting the Protein target first.
+Use my listed foods in the most efficient way possible.
+Do **NOT** replace my foods with your own recommendations.
+If my listed foods are insufficient to reach my calorie or protein target, tell me exactly how much is missing before suggesting anything else.
+
+## Output Format
+
+Daily Calories (Maintenance & Target)
+Daily Protein Target
+Complete Meal Plan
+Calories & Protein Per Meal
+Total Daily Calories & Protein
+Important Notes
+
+
+
+**Language**
+Explain everything in **simple Hinglish (Hindi written in English).** Keep the response beginner-friendly, practical, and easy to cook.
